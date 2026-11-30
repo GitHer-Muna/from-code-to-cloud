@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" font-family="system-ui, Segoe UI, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#44506a"/></marker></defs>
+  <rect width="900" height="220" fill="#fafaf7"/>
+  <g fill="#fff" stroke="#44506a" stroke-width="2">
+    <rect x="20" y="70" width="150" height="80" rx="12"/>
+    <rect x="260" y="70" width="170" height="80" rx="12"/>
+    <rect x="520" y="70" width="170" height="80" rx="12"/>
+    <rect x="770" y="70" width="110" height="80" rx="12"/>
+  </g>
+  <g text-anchor="middle" fill="#1c2230">
+    <text x="95" y="105" font-size="17" font-weight="700">Your laptop</text>
+    <text x="95" y="128" font-size="13">site/ folder</text>
+    <text x="345" y="105" font-size="17" font-weight="700">Amazon S3</text>
+    <text x="345" y="128" font-size="13">private bucket, stores files</text>
+    <text x="605" y="105" font-size="17" font-weight="700">CloudFront</text>
+    <text x="605" y="128" font-size="13">safe link, fast loading</text>
+    <text x="825" y="105" font-size="17" font-weight="700">Visitor</text>
+    <text x="825" y="128" font-size="13">opens your link</text>
+  </g>
+  <g stroke="#44506a" stroke-width="2.5" marker-end="url(#a)">
+    <line x1="172" y1="110" x2="256" y2="110"/>
+    <line x1="518" y1="110" x2="432" y2="110" stroke-dasharray="6 5"/>
+    <line x1="692" y1="110" x2="766" y2="110" stroke-dasharray="0"/>
+  </g>
+  <g font-size="12" fill="#5d6677" text-anchor="middle">
+    <text x="214" y="98">upload</text>
+    <text x="475" y="98">reads</text>
+    <text x="729" y="98">serves</text>
+    <text x="475" y="180">The bucket stays private. Only CloudFront can read it.</text>
+  </g>
+</svg>
